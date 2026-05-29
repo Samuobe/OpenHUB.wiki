@@ -26,3 +26,5 @@ To use this you only need to write the name of your city in the configuration.
 To use immich widget you need two things:
 - Configure it in the settings
 - Create an album in immich call "OpenHUB"
+
+OpenHUB will automatically update your photos at the end of the current slideshow.
